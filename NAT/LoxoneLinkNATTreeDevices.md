@@ -50,6 +50,7 @@ Air-labelled firmware, known Nano IO Air variants, and records without a known f
 | HoermannTree | `0x00008028` |
 | FanControlTree | `0x00008029` |
 | TouchFlexUSTree | `0x0000802A` |
+| TouchPureDisplay | `0x0000802B` |
 | CeilinglightTree | `0x0000802C` |
 | SpotlightTree | `0x0000802D` |
 | DownlightTree | `0x0000802E` |
