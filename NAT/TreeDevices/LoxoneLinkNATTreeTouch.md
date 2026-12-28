@@ -4,8 +4,8 @@
 | ------  | ------- | ----------- | --- | ----------- |
 | Digital | 0x00    | Touch       | S←E | Button touched, 5-bits for the 5 different touch zones (1:Top-Left, 2:Top-Right, 4:Center, 8:Bottom-Left, 16:Bottom-Right), multiple buttons are possible.  |
 | Digital | 0x00    | Buzzer      | S→E | Bit 0:Buzzer on/off |
-| Analog  | 0x00    | Temperature | S←E | Temperature in Celcius, sent every n minutes and after startup. Signed value multiplied by 1000.0 (scaling factor 5). |
-| Analog  | 0x01    | Humidity    | S←E | Humidity in Percent, sent every n minutes and after startup. Signed value multiplied by 1000.0 (scaling factor 5). |
+| Analog  | 0x00    | Temperature | S←E | Temperature in Celcius, sent every n minutes/seconds, after startup and at change. Signed value multiplied by 1000.0 (scaling factor 5). |
+| Analog  | 0x01    | Humidity    | S←E | Humidity in Percent, sent every n minutes/seconds, after startup and at change. Signed value multiplied by 1000.0 (scaling factor 5). |
 
 Configuration Version 2 and 3:
 
