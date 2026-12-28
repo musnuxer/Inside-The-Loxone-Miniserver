@@ -7,9 +7,9 @@
 | Analog  | 0x00    | Temperature | S←E | Temperature in Celcius, sent every n minutes and after startup. Signed value multiplied by 1000.0 (scaling factor 5). |
 | Analog  | 0x01    | Humidity    | S←E | Humidity in Percent, sent every n minutes and after startup. Signed value multiplied by 1000.0 (scaling factor 5). |
 
-Configuration Version 2:
+Configuration Version 2 and 3:
 
 | Offset   | Value | Description |
 | -------- | ----- | ----------- |
-|  8…11    |     1 | Send interval for temperature and humidity in minutes |
+|  8…11    |     1 | Send interval for temperature and humidity in minutes(v2)/seconds(v3) |
 |   12     |   1/0 | Audible Acknowledgement on/off |
