@@ -34,7 +34,7 @@ Air-labelled firmware, known Nano IO Air variants, and records without a known f
 | [RdsSpotWwTree](TreeDevices/LoxoneLinkNATLED.md) | `0x00008017` |
 | PowerTree | `0x00008018` |
 | Nano2RelayTree, Nano2RelayTree_V2 | `0x00008019` |
-| PresenceSensorTree | `0x0000801A` |
+| [PresenceSensorTree](TreeDevices/LoxoneLinkNATTreePresence.md) | `0x0000801A` |
 | SmokePresenceTree_EU, SmokePresenceTree_US | `0x0000801B` |
 | [NFCCodeTouchTree](TreeDevices/LoxoneLinkNATTreeNFCCodeTouch.md) | `0x0000801C` |
 | NanoMotorControllerTree | `0x0000801E` |
