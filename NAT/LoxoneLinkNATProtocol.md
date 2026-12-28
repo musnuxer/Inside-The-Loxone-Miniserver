@@ -239,6 +239,7 @@ Commands fall into 3 groups:
 |  `0x88` | composite RGBW Value | S→E | Set a composite RGBW value with red:`B3`,green:`B4`,blue:`B5` and white:`B6` and a fading time of `val16` |
 |  `0x89` | Keypad Value | S←E | Entered value on a Keypad |
 |  `0x8a` | composite white Value | S→E | 15 byte fragmented package. Set a composite white value with value1:`B3`,value2:`B4`,value3:`B5`,value4:`B6`, fading time 1:`B7+(B8<<8)`, fading time 2:`B9+(B10<<8)`, fading time 3:`B11+(B12<<8)`, fading time 4:`B13+(B14<<8)`  |
+|  `0x8e` | Alarm Packet | ? | ? |
 |  `0x8d` | Tree Internorm Data Packet | ? | ? |
 |  `0x90` | Crypt Digital Value | | After decryption, treated like "Digital Value" – only used by NFC Keypad |
 |  `0x91` | Crypt Analog Value | | After decryption, treated like "Analog Value" – only used by NFC Keypad |
