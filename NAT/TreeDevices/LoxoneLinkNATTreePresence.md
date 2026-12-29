@@ -20,5 +20,5 @@ Configuration Version 3:
 |   24     |     1 | Sensitivity 0:Max, 1:High, 2:Medium, 3:Low |
 |   26…27  |     1 | Overrun time motion [s] |
 |   28…29  |     1 | Brightness transmission cycle [s] |
-|   30…31  |     1 | Brightness change delta [%] |
+|   30(…31)|     1 | Brightness change delta [%] (might be byte 30 only) |
 |   52     |     1 | unknown, but have seen different values... |
